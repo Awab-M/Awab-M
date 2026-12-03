@@ -15,6 +15,7 @@ I build practical systems for small businesses and technical teams — from cust
 - **S.A. Canada wholesale portal** — B2B catalogue, customer ordering, admin/back-office workflows, invoicing and payment ledger.
 - **InvoiceMailer** — C#/.NET service for generating invoice PDFs from SQL data and sending them automatically.
 - **OpenFugu** — multi-model LLM orchestrator with research, execution, training, serving and evaluation stages: https://github.com/Awab-M/OpenFugu
+- **mi ai** — working local React/TypeScript + Node/SQLite MVP with a dedicated `CLAUDE.md` agent context, explicit safety invariants, and a `npm run verify` typecheck/test/build pipeline: https://github.com/Awab-M/mi-ai
 - **AI-Awab / Awab Lab** — FastAPI/React, vector memory, agent observation, provenance tracking, auditing, and interactive experiments.
 
 **Evaluation and QA samples**
